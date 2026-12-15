@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "scope": "global_mutating_work",
-  "status": "idle",
-  "lease_id": "atdemo-shield-ending-20261122-03",
-  "owner": "01a202c9-3870-7e42-b334-4561112cd7e4",
+  "status": "active",
+  "lease_id": "studio-r34-20261215",
+  "owner": "01a2704a-209a-7531-ad04-a7bed4ce5bcd",
   "authoritative_branch": "integration/kg001-candidate3-pppv-v2",
   "base_head_at_acquire": "bcc196103ddf137d05cc6f2d6724d9fe5bd0b8bc",
   "acquired_on": "2026-10-05",
   "expires": null,
   "note": "USER_APPROVED_REOPEN: Demo Candidate 8 completion priority first; Retail retained second. Fidelity HOLD; no promotion.",
-  "owner_thread_id": "01a202c9-3870-7e42-b334-4561112cd7e4",
+  "owner_thread_id": "01a2704a-209a-7531-ad04-a7bed4ce5bcd",
   "queue": [
     {
       "thread_id": "chatgpt-openazrael-retail-20261007",
@@ -20,7 +20,7 @@
     }
   ],
   "active_run": null,
-  "last_seen_at": "2026-11-22T18:09:04.677354+00:00",
+  "last_seen_at": "2026-12-15T21:01:47.258631+00:00",
   "protocol": {
     "version": 2,
     "branch": "coordination/single-writer",
@@ -59,7 +59,7 @@
     "source_corpus_modified": false,
     "project_input_selection_modified": false
   },
-  "acquired_at": "2026-11-22T18:09:04.677354+00:00",
+  "acquired_at": "2026-12-15T21:01:47.258631+00:00",
   "priority_authorization": {
     "requested": "2026-10-09",
     "intent": "REOPEN_DEMO_C8_PRIORITY_BEFORE_RETAIL",
