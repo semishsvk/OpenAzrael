@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "scope": "global_mutating_work",
-  "status": "active",
+  "status": "idle",
   "lease_id": "studio-r34-20261215",
   "owner": "01a2704a-209a-7531-ad04-a7bed4ce5bcd",
   "authoritative_branch": "integration/kg001-candidate3-pppv-v2",
@@ -34,30 +34,13 @@
     "waiting": "release-and-record-dependency-ticket",
     "expiry": "never-auto-steal"
   },
-  "released_at": "2026-11-22T18:15:15.129119+00:00",
+  "released_at": "2026-12-15T21:13:35.389496+00:00",
   "reconciliation": {
-    "schema": "OpenAzrael.VideoCaptureReconciliation.v1",
-    "observed_utc": "2026-11-22T18:15:13.163761+00:00",
     "head": "a296b82ffc829ca86811a59a4490811abb22d7bc",
-    "git_status": {
-      "porcelain_sha256": "68f9deb778d0d0bef4909384f4c1419f32fe9bc6705c81440f9175b1389ea988",
-      "capture_only": true
-    },
-    "remote_head": "55207b3b666a91970c7c5008892e00ae91ce9447\trefs/heads/integration/kg001-candidate3-pppv-v2",
-    "branch": "integration/kg001-candidate3-pppv-v2",
-    "sync_state": "Capture-only task; no game repository changes, commits, merges or pushes. Existing dirty/untracked work preserved. Exact current R2292 PCK remained unchanged.",
-    "task_processes_stopped": true,
-    "coordinator": {
-      "status": "EXITED",
-      "exit_code": 0,
-      "seconds": 199.902,
-      "stdout_SHA256": "0a382454b5b40fff2c8dfb13522cc2d4e6eb101a5a16f4b8aec582ee2c940093",
-      "stderr_SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "fidelity_accepted": false
-    },
-    "video_qa": "PARTIAL_FIDELITY_HOLD",
-    "source_corpus_modified": false,
-    "project_input_selection_modified": false
+    "git_status": "44 ahead, pre-existing edits and untracked retail evidence retained. 83 porcelain rows. SHA256 b2810d4f2f14786b692626d66faf6ab0f2517f3f97a78b5d620786fbfc47d865",
+    "remote_head": "55207b3b666a91970c7c5008892e00ae91ce9447",
+    "sync_state": "Authoritative game checkout unchanged. Local isolated DEV snapshot only. Exported debug PCK passed R34-R36-R35 with new bindings, synchronized portal support and crouch. No game publication. Music bindings missing.",
+    "task_processes_stopped": true
   },
   "acquired_at": "2026-12-15T21:01:47.258631+00:00",
   "priority_authorization": {
