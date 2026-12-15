@@ -19,20 +19,8 @@
       "dependency": "USER_APPROVED_PRIORITY_DEMO_C8_FIRST_RETAIL_SECOND: wait until C8 Niamh/Miles fidelity closure or explicit Demo checkpoint handoff; preserve Retail ticket"
     }
   ],
-  "active_run": {
-    "run_id": "75ec9ce5-0c05-4bc2-bbe0-5e425ad00738",
-    "host": "HomePC",
-    "supervisor_pid": 56168,
-    "started_at": "2026-12-15T21:39:02.736418+00:00",
-    "cwd": "C:\\Users\\msemj\\Documents\\Codex\\2026-12-13\\preco-je-vyvoj-frameworku-taky-pomaly",
-    "command": [
-      "C:/Users/msemj/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
-      "-B",
-      "azrun.py",
-      "package"
-    ]
-  },
-  "last_seen_at": "2026-12-15T21:38:14.960525+00:00",
+  "active_run": null,
+  "last_seen_at": "2026-12-15T21:39:09.839060+00:00",
   "protocol": {
     "version": 2,
     "branch": "coordination/single-writer",
