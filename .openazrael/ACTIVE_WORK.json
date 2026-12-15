@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "scope": "global_mutating_work",
-  "status": "idle",
-  "lease_id": "studio-r34-20261215",
+  "status": "active",
+  "lease_id": "native-r34-20261215",
   "owner": "01a2704a-209a-7531-ad04-a7bed4ce5bcd",
   "authoritative_branch": "integration/kg001-candidate3-pppv-v2",
   "base_head_at_acquire": "bcc196103ddf137d05cc6f2d6724d9fe5bd0b8bc",
@@ -20,7 +20,7 @@
     }
   ],
   "active_run": null,
-  "last_seen_at": "2026-12-15T21:12:51.489396+00:00",
+  "last_seen_at": "2026-12-15T21:24:26.971098+00:00",
   "protocol": {
     "version": 2,
     "branch": "coordination/single-writer",
@@ -42,7 +42,7 @@
     "sync_state": "Authoritative game checkout unchanged. Local isolated DEV snapshot only. Exported debug PCK passed R34-R36-R35 with new bindings, synchronized portal support and crouch. No game publication. Music bindings missing.",
     "task_processes_stopped": true
   },
-  "acquired_at": "2026-12-15T21:01:47.258631+00:00",
+  "acquired_at": "2026-12-15T21:24:26.971098+00:00",
   "priority_authorization": {
     "requested": "2026-10-09",
     "intent": "REOPEN_DEMO_C8_PRIORITY_BEFORE_RETAIL",
