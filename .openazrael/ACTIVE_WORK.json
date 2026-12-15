@@ -19,22 +19,8 @@
       "dependency": "USER_APPROVED_PRIORITY_DEMO_C8_FIRST_RETAIL_SECOND: wait until C8 Niamh/Miles fidelity closure or explicit Demo checkpoint handoff; preserve Retail ticket"
     }
   ],
-  "active_run": {
-    "run_id": "00496d1a-db04-47fb-90c5-3d6881cc9051",
-    "host": "HomePC",
-    "supervisor_pid": 31800,
-    "started_at": "2026-12-15T21:51:42.082429+00:00",
-    "cwd": "C:\\Users\\msemj\\Documents\\Codex\\2026-12-13\\preco-je-vyvoj-frameworku-taky-pomaly",
-    "command": [
-      "git",
-      "-C",
-      "F:/OpenRemaster/OpenAzrael",
-      "apply",
-      "--whitespace=error",
-      "C:/Users/msemj/Documents/Codex/2026-12-13/preco-je-vyvoj-frameworku-taky-pomaly/az-main/OpenAzrael-main.patch"
-    ]
-  },
-  "last_seen_at": "2026-12-15T21:51:01.269743+00:00",
+  "active_run": null,
+  "last_seen_at": "2026-12-15T21:51:43.782705+00:00",
   "protocol": {
     "version": 2,
     "branch": "coordination/single-writer",
