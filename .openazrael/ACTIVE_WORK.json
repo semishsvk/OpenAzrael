@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "scope": "global_mutating_work",
-  "status": "idle",
-  "lease_id": "native-r34-20261215",
+  "status": "active",
+  "lease_id": "main-route-20261215",
   "owner": "01a2704a-209a-7531-ad04-a7bed4ce5bcd",
   "authoritative_branch": "integration/kg001-candidate3-pppv-v2",
   "base_head_at_acquire": "bcc196103ddf137d05cc6f2d6724d9fe5bd0b8bc",
@@ -20,7 +20,7 @@
     }
   ],
   "active_run": null,
-  "last_seen_at": "2026-12-15T21:39:09.839060+00:00",
+  "last_seen_at": "2026-12-15T21:44:31.461852+00:00",
   "protocol": {
     "version": 2,
     "branch": "coordination/single-writer",
@@ -42,7 +42,7 @@
     "sync_state": "Local changes only in scripts/candidate_music_v135.gd, legacy_ambient_audio.gd and legacy_menu_runtime_v145.gd. Audio patch SHA256 ae49952702133aeb20debbbb30b86ed5f47ab97bf54988bdeb526aaa32365e19. Verified six bindings and menu exit on fresh copy. Separate DEV export with previous movement changes passed native Studio route and window shutdown. Forced engine --quit-after bypasses graceful shutdown. No game commit or publication.",
     "task_processes_stopped": true
   },
-  "acquired_at": "2026-12-15T21:24:26.971098+00:00",
+  "acquired_at": "2026-12-15T21:44:31.461852+00:00",
   "priority_authorization": {
     "requested": "2026-10-09",
     "intent": "REOPEN_DEMO_C8_PRIORITY_BEFORE_RETAIL",
