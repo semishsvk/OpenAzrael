@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "scope": "global_mutating_work",
-  "status": "active",
+  "status": "idle",
   "lease_id": "main-route-20261215",
   "owner": "01a2704a-209a-7531-ad04-a7bed4ce5bcd",
   "authoritative_branch": "integration/kg001-candidate3-pppv-v2",
@@ -34,12 +34,12 @@
     "waiting": "release-and-record-dependency-ticket",
     "expiry": "never-auto-steal"
   },
-  "released_at": "2026-12-15T21:39:18.371977+00:00",
+  "released_at": "2026-12-15T21:55:48.398909+00:00",
   "reconciliation": {
     "head": "a296b82ffc829ca86811a59a4490811abb22d7bc",
-    "git_status": "44 ahead, original 83 porcelain rows preserved plus 3 local audio and menu changes. Status SHA256 92b8f957554a4576c99ef7276e3ddb459d17d6dc7ac502721da66aaf76badd57",
+    "git_status": "44 ahead, existing work preserved. Integrated local changes in player, manager, audio, Windows preset, new addon and probes. Porcelain SHA256 22d542244901139b5206b4978740e897b21e23c0a7e9d57ff935bae7493b0928",
     "remote_head": "55207b3b666a91970c7c5008892e00ae91ce9447",
-    "sync_state": "Local changes only in scripts/candidate_music_v135.gd, legacy_ambient_audio.gd and legacy_menu_runtime_v145.gd. Audio patch SHA256 ae49952702133aeb20debbbb30b86ed5f47ab97bf54988bdeb526aaa32365e19. Verified six bindings and menu exit on fresh copy. Separate DEV export with previous movement changes passed native Studio route and window shutdown. Forced engine --quit-after bypasses graceful shutdown. No game commit or publication.",
+    "sync_state": "Local changes only. Verified source snapshot SHA256 0859cee1003f2c630a84e1e864180d7edb867a13de6064f1eb5084f20821f17b and exported PCK a00748e4ba9dd85993d69c48fe6d280ed8fb8a2bbebe1603f7c3de3eb523f54a. Native Studio, physical R34-R36-R35, music, graceful exit and Windows --quit-after passed. No game commit or publication.",
     "task_processes_stopped": true
   },
   "acquired_at": "2026-12-15T21:44:31.461852+00:00",
