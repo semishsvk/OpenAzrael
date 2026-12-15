@@ -19,26 +19,8 @@
       "dependency": "USER_APPROVED_PRIORITY_DEMO_C8_FIRST_RETAIL_SECOND: wait until C8 Niamh/Miles fidelity closure or explicit Demo checkpoint handoff; preserve Retail ticket"
     }
   ],
-  "active_run": {
-    "run_id": "1a87f265-d2c3-435e-81c8-c11cb93dcd91",
-    "host": "HomePC",
-    "supervisor_pid": 33156,
-    "started_at": "2026-12-15T21:54:21.886384+00:00",
-    "cwd": "C:\\Users\\msemj\\Documents\\Codex\\2026-12-13\\preco-je-vyvoj-frameworku-taky-pomaly",
-    "command": [
-      "C:/Program Files/nodejs/node.exe",
-      "C:\\Users\\msemj\\Documents\\Codex\\2026-12-13\\preco-je-vyvoj-frameworku-taky-pomaly\\framework\\development\\studio_d7\\tools\\project-session.mjs",
-      "F:/OpenRemaster/OpenAzrael",
-      "C:\\Users\\msemj\\Documents\\Codex\\2026-12-13\\preco-je-vyvoj-frameworku-taky-pomaly\\az-release\\studio-runtime\\Godot_v4.7.2-stable_win64.exe",
-      "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
-      "C:\\Users\\msemj\\Documents\\Codex\\2026-12-13\\preco-je-vyvoj-frameworku-taky-pomaly\\az-release\\candidate\\export\\OpenAzrael.pck",
-      "a00748e4ba9dd85993d69c48fe6d280ed8fb8a2bbebe1603f7c3de3eb523f54a",
-      "C:\\Users\\msemj\\Documents\\Codex\\2026-12-13\\preco-je-vyvoj-frameworku-taky-pomaly\\az-release\\candidate",
-      "--desktop-check",
-      "C:\\Users\\msemj\\Documents\\Codex\\2026-12-13\\preco-je-vyvoj-frameworku-taky-pomaly\\az-release\\candidate\\OpenRemaster-Studio-DEV.exe"
-    ]
-  },
-  "last_seen_at": "2026-12-15T21:53:47.422040+00:00",
+  "active_run": null,
+  "last_seen_at": "2026-12-15T21:54:25.605416+00:00",
   "protocol": {
     "version": 2,
     "branch": "coordination/single-writer",
